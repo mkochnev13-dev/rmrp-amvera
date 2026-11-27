@@ -2,7 +2,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import urllib.request
 import urllib.error
 
-TARGET = "https://supabase.co"
+TARGET = "https://supabase.co/unejwdoylcvtwyhjnltp/"
 
 class ProxyHandler(BaseHTTPRequestHandler):
     def do_OPTIONS(self):
