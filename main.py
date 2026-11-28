@@ -52,4 +52,6 @@ class ProxyHandler(BaseHTTPRequestHandler):
     do_DELETE = handle_proxy
 
 if __name__ == "__main__":
-    ThreadingHTTPServer(("0.0.0.0", 80), ProxyHandler).serve_forever()
+    port = int(os.getenv("PORT", 8000))
+    ThreadingHTTPServer(("0.0.0.0", port), AppHandler).serve_forever()
+
